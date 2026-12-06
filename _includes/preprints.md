@@ -6,11 +6,12 @@
 
 ## Publications and Preprints
 
-This is a full list of all my published journal articles and preprints.
-Some of these preprints, especially the earliest ones, will no longer be submitted to any journal.
+<!-- This is a full list of all my published journal articles and preprints.
+Some of these preprints, especially the earliest ones, will no longer be submitted to any journal. -->
 
-<!-- <a href="https://runbolicarey.com/assets/downloads/Papers_by_Runbo_Li_website.pdf"><span>Papers by Runbo Li</span></a> -->
+<!-- <a href="https://runbolicarey.com/assets/downloads/Papers_by_Runbo_Li_website.pdf"><span>Papers by Runbo Li</span></a> <!-- 
 
+<!-- 
 <ul style="margin:0 0 5px;">
   <li>41. Primes in arithmetic progressions to large moduli with multilinear weights. Preprint. <a href="https://runbolicarey.com/assets/downloads/Primes_in_arithmetic_progressions_to_large_moduli_with_multilinear_weights.pdf"><span>Download</span></a>. <a href="https://arxiv.org/abs/2611.29075"><span>arXiv</span></a></li>  
   <li>40. Primes in almost all short intervals III. Preprint. <a href="https://runbolicarey.com/assets/downloads/Primes_in_almost_all_short_intervals_III.pdf"><span>Download</span></a>. <a href="https://doi.org/10.33774/coe-2026-cvr4f"><span>Cambridge Open Engage</span></a></li>  
@@ -54,3 +55,5 @@ Some of these preprints, especially the earliest ones, will no longer be submitt
   <li>2. On the upper and lower bound orders of almost prime triples. Preprint. <a href="https://runbolicarey.com/assets/downloads/On_the_upper_and_lower_bound_orders_of_almost_prime_triples.pdf"><span>Download</span></a>. <a href="https://arxiv.org/abs/2401.01348"><span>arXiv</span></a></li>
   <li>1. On some problems of primes with the floor function. Preprint. <a href="https://runbolicarey.com/assets/downloads/On_some_problems_of_primes_involving_the_floor_function.pdf"><span>Download</span></a>. <a href="https://arxiv.org/abs/2308.16301"><span>arXiv</span></a></li>  
 </ul>
+-->
+
