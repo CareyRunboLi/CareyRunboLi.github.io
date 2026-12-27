@@ -7,6 +7,7 @@
 ## AI4Math
 
 <ul style="margin:0 0 5px;">
+  <li>Bombieri–Vinogradov up to $1/2 + 2^{-2^{319}}$ with fixed residue classes. <a href="https://runbolicarey.com/assets/ai4math/Bombieri__Vinogradov_up_to_with_fixed_residue_classes.pdf"><span>Download</span></a></li>  
   <li>Type-I estimates with a rough variable to moduli beyond $x^{1/2}$ in a fixed residue class. Claude Opus 5.5. <a href="https://runbolicarey.com/assets/ai4math/Claude_roughTypeI.pdf"><span>Download</span></a></li>  
   <li>Type-I$_3$ estimates for general moduli beyond $x^{1/2}$ with a fixed residue class. Claude Opus 5.5. <a href="https://runbolicarey.com/assets/ai4math/Claude_I3.pdf"><span>Download</span></a></li>  
 </ul>
