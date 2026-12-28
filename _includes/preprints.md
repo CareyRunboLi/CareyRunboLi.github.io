@@ -6,7 +6,7 @@
 
 ## Publications and Preprints
 
-For my published journal articles and preprints written in 2023–2026, see the <a href="https://runbolicarey.com/assets/downloads/Recent_progress_on_my_papers.pdf"><span>recent progress</span></a>. Also see the <a href="https://runbolicarey.com/assets/downloads/A_full_list_of_my_papers.pdf"><span>author's version</span></a> of these papers.
+For my published journal articles and preprints written in 2023–2027, see the <a href="https://runbolicarey.com/assets/downloads/Recent_progress_on_my_papers.pdf"><span>recent progress</span></a>. Also see the <a href="https://runbolicarey.com/assets/downloads/A_full_list_of_my_papers.pdf"><span>author's version</span></a> of these papers.
 
 <!-- This is a full list of all my published journal articles and preprints.
 Some of these preprints, especially the earliest ones, will no longer be submitted to any journal. -->
