@@ -2,8 +2,6 @@
 layout: homepage
 ---
 
-# Runbo Li
-
 <!-- ## About Me -->
 
 <!-- I am an undergraduate student in the Department of Mathematics at Imperial College London. -->
@@ -18,5 +16,5 @@ Department of Mathematics, Imperial College London
 International Curriculum Center, The High School Affiliated to Renmin University of China  
 *2023–2026*  
 
-[Mathematics]({{ '/math' | relative_url }})
+## [Mathematics]({{ '/math' | relative_url }})
 
