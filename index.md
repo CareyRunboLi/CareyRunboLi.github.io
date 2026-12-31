@@ -2,9 +2,11 @@
 layout: homepage
 ---
 
-## About Me
+# Runbo Li
 
-I am an undergraduate student in the Department of Mathematics at Imperial College London.
+<!-- ## About Me -->
+
+<!-- I am an undergraduate student in the Department of Mathematics at Imperial College London. -->
 
 ## Education 
 
@@ -16,15 +18,5 @@ Department of Mathematics, Imperial College London
 International Curriculum Center, The High School Affiliated to Renmin University of China  
 *2023–2026*  
 
-{% include_relative _includes/preprints.md %}
-
-<!-- {% include_relative _includes/selected.md %} -->
-
-{% include_relative _includes/ai4math.md %}
-
-{% include_relative _includes/manuscripts.md %}
-
-{% include_relative _includes/presentations.md %}
-
-{% include_relative _includes/ancillaryfiles.md %}
+[Mathematics]({{ '/math' | relative_url }})
 
